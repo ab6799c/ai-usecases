@@ -30,6 +30,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+          # 站点资源用相对路径，子路径部署也能加载
 
   deploy:
     needs: build
