@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI用例库 · AI用例库</title>
+<meta name="description" content="什么场景，用什么工具，怎么用 —— 每天更新的 AI 工具与实战用例导航">
+<meta property="og:title" content="AI用例库 · AI用例库">
+<meta property="og:description" content="什么场景，用什么工具，怎么用 —— 每天更新的 AI 工具与实战用例导航">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aihub-usecases.vercel.app/index.html">
+<link rel="canonical" href="https://aihub-usecases.vercel.app/index.html">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Organization", "name": "AI用例库", "url": "https://aihub-usecases.vercel.app", "description": "什么场景，用什么工具，怎么用 —— 每天更新的 AI 工具与实战用例导航"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebSite", "name": "AI用例库", "url": "https://aihub-usecases.vercel.app"}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/index.html" class="logo">🧭 AI用例库</a>
+    <nav class="nav">
+      <a href="/index.html">首页</a>
+      <a href="/categories.html">分类</a>
+      <a href="/cases.html">用例</a>
+      <a href="/news.html">资讯</a>
+      <a href="/submit.html">提交工具</a>
+      <a href="/sponsor.html">合作</a>
+    </nav>
+  </div>
+</header>
+<main class="container">
+
+<div class="hero">
+  <h1>什么场景，用什么工具，怎么用 —— 每天更新的 AI 工具与实战用例导航</h1>
+  <p>不知道 AI 能干什么？来这里查。收录真实好用的 AI 工具和经过验证的实战用例，
+     按场景分类，看完就能上手。</p>
+  <div class="hero-search">
+    <input id="hero-search-input" type="text" placeholder="搜索工具或用例，如：PPT、写代码、周报……">
+    <button type="button" onclick="document.getElementById('hero-search-input').focus()">搜索</button>
+  </div>
+  <div class="hero-stats">
+    <div><b>42</b>收录工具</div>
+    <div><b>8</b>个分类</div>
+    <div><b>14</b>个实战用例</div>
+  </div>
+</div>
+
+<section>
+  <h2 class="section-title">按场景找工具</h2>
+  <p class="section-sub">先想清楚你要解决什么问题，再按分类挑工具。</p>
+  <div class="cat-grid">
+<a class="cat-card" href="/category/coding.html">
+  <div class="cat-icon">💻</div>
+  <h3>编程开发</h3>
+  <p>AI 直接帮你写代码、改代码、跑调试，开发效率翻倍</p>
+  <span class="cat-count">8 款工具</span>
+</a>
+<a class="cat-card" href="/category/chat.html">
+  <div class="cat-icon">💬</div>
+  <h3>对话助手</h3>
+  <p>日常问答、写作、翻译、搜索，一个会思考的搭子</p>
+  <span class="cat-count">10 款工具</span>
+</a>
+<a class="cat-card" href="/category/office.html">
+  <div class="cat-icon">📊</div>
+  <h3>办公效率</h3>
+  <p>PPT、Excel、文档、会议纪要，办公里的体力活全交给 AI</p>
+  <span class="cat-count">4 款工具</span>
+</a>
+<a class="cat-card" href="/category/image.html">
+  <div class="cat-icon">🎨</div>
+  <h3>图像生成</h3>
+  <p>文生图、图像编辑、设计出图，创意不用等设计师</p>
+  <span class="cat-count">5 款工具</span>
+</a>
+<a class="cat-card" href="/category/video.html">
+  <div class="cat-icon">🎬</div>
+  <h3>视频生成</h3>
+  <p>文生视频、数字人、自动剪辑，一个人就是一支团队</p>
+  <span class="cat-count">6 款工具</span>
+</a>
+<a class="cat-card" href="/category/agent.html">
+  <div class="cat-icon">🤖</div>
+  <h3>智能体</h3>
+  <p>能自己规划、动手干活的 AI Agent，配置好就能自动跑</p>
+  <span class="cat-count">5 款工具</span>
+</a>
+<a class="cat-card" href="/category/audio.html">
+  <div class="cat-icon">🔊</div>
+  <h3>音频语音</h3>
+  <p>配音、写歌、语音转写，声音相关的活儿一键搞定</p>
+  <span class="cat-count">3 款工具</span>
+</a>
+<a class="cat-card" href="/category/data.html">
+  <div class="cat-icon">📈</div>
+  <h3>数据分析</h3>
+  <p>数据清洗、找规律、出报告，不会写代码也能做分析</p>
+  <span class="cat-count">1 款工具</span>
+</a></div>
+</section>
+
+<section>
+  <h2 class="section-title">热门标签</h2>
+  <p class="section-sub">按标签快速定位同类工具。</p>
+  <div class="tag-cloud"><a class="tag-chip" href="/tag/免费.html">免费<span class="tc-count">10</span></a><a class="tag-chip" href="/tag/国产.html">国产<span class="tc-count">10</span></a><a class="tag-chip" href="/tag/开源.html">开源<span class="tc-count">6</span></a><a class="tag-chip" href="/tag/免费额度.html">免费额度<span class="tc-count">4</span></a><a class="tag-chip" href="/tag/全能.html">全能<span class="tc-count">3</span></a><a class="tag-chip" href="/tag/文生视频.html">文生视频<span class="tc-count">3</span></a><a class="tag-chip" href="/tag/自主执行.html">自主执行<span class="tc-count">3</span></a><a class="tag-chip" href="/tag/AI IDE.html">AI IDE<span class="tc-count">2</span></a><a class="tag-chip" href="/tag/IDE插件.html">IDE插件<span class="tc-count">2</span></a><a class="tag-chip" href="/tag/代码补全.html">代码补全<span class="tc-count">2</span></a><a class="tag-chip" href="/tag/低代码.html">低代码<span class="tc-count">2</span></a><a class="tag-chip" href="/tag/可本地部署.html">可本地部署<span class="tc-count">2</span></a><a class="tag-chip" href="/tag/可自部署.html">可自部署<span class="tc-count">2</span></a><a class="tag-chip" href="/tag/命令行.html">命令行<span class="tc-count">2</span></a></div>
+</section>
+
+<section>
+  <h2 class="section-title">精选工具</h2>
+  <p class="section-sub">每个分类里最值得先用的那一档。</p>
+  <div class="tool-grid">
+<div class="tool-card filterable" data-keywords="Cursor 编程开发 AI编程 代码编辑器 对话式开发 AI 原生代码编辑器，把大模型直接嵌进 IDE，用对话的方式写代码、改代码、查问题，支持全仓库级重构。">
+  <div class="tool-card-top"><h3><a href="/tools/cursor.html">Cursor</a></h3><span class="badge badge-feat">精选</span></div>
+  <p>AI 原生代码编辑器，把大模型直接嵌进 IDE，用对话的方式写代码、改代码、查问题，支持全仓库级重构。</p>
+  <div class="tool-tags"><a class="tag tag-link" href="/tag/AI编程.html">AI编程</a><a class="tag tag-link" href="/tag/代码编辑器.html">代码编辑器</a><a class="tag tag-link" href="/tag/对话式开发.html">对话式开发</a></div>
+  <a class="btn" href="https://cursor.com" target="_blank" rel="noopener">前往使用 →</a>
+</div>
+<div class="tool-card filterable" data-keywords="Claude Code 编程开发 命令行 自主执行 开发智能体 跑在终端里的开发智能体，你说一句需求，它自己读代码、改文件、跑测试，直到把活儿干完。">
+  <div class="tool-card-top"><h3><a href="/tools/claude-code.html">Claude Code</a></h3><span class="badge badge-feat">精选</span></div>
+  <p>跑在终端里的开发智能体，你说一句需求，它自己读代码、改文件、跑测试，直到把活儿干完。</p>
+  <div class="tool-tags"><a class="tag tag-link" href="/tag/命令行.html">命令行</a><a class="tag tag-link" href="/tag/自主执行.html">自主执行</a><a class="tag tag-link" href="/tag/开发智能体.html">开发智能体</a></div>
+  <a class="btn" href="https://docs.anthropic.com/en/docs/claude-code" target="_blank" rel="noopener">前往使用 →</a>
+</div>
+<div class="tool-card filterable" data-keywords="DeepSeek 对话助手 国产 推理强 免费 国产大模型里的推理强者，逻辑分析、数学、代码能力突出，对话响应快，日常使用基本免费。">
+  <div class="tool-card-top"><h3><a href="/tools/deepseek.html">DeepSeek</a></h3><span class="badge badge-feat">精选</span></div>
+  <p>国产大模型里的推理强者，逻辑分析、数学、代码能力突出，对话响应快，日常使用基本免费。</p>
+  <div class="tool-tags"><a class="tag tag-link" href="/tag/国产.html">国产</a><a class="tag tag-link" href="/tag/推理强.html">推理强</a><a class="tag tag-link" href="/tag/免费.html">免费</a></div>
+  <a class="btn" href="https://chat.deepseek.com" target="_blank" rel="noopener">前往使用 →</a>
+</div>
+<div class="tool-card filterable" data-keywords="Kimi 对话助手 长文本 文件阅读 免费 擅长读长文档、长网页，丢一个 PDF 或链接就能总结、提炼、问答，处理资料非常省时间。">
+  <div class="tool-card-top"><h3><a href="/tools/kimi.html">Kimi</a></h3><span class="badge badge-feat">精选</span></div>
+  <p>擅长读长文档、长网页，丢一个 PDF 或链接就能总结、提炼、问答，处理资料非常省时间。</p>
+  <div class="tool-tags"><a class="tag tag-link" href="/tag/长文本.html">长文本</a><a class="tag tag-link" href="/tag/文件阅读.html">文件阅读</a><a class="tag tag-link" href="/tag/免费.html">免费</a></div>
+  <a class="btn" href="https://kimi.moonshot.cn" target="_blank" rel="noopener">前往使用 →</a>
+</div>
+<div class="tool-card filterable" data-keywords="Gamma 办公效率 PPT 网页演示 一键生成 输入一句话或一个主题，自动生成整套 PPT 或网页演示文稿，设计感在线，改起来也方便。">
+  <div class="tool-card-top"><h3><a href="/tools/gamma.html">Gamma</a></h3><span class="badge badge-feat">精选</span></div>
+  <p>输入一句话或一个主题，自动生成整套 PPT 或网页演示文稿，设计感在线，改起来也方便。</p>
+  <div class="tool-tags"><a class="tag tag-link" href="/tag/PPT.html">PPT</a><a class="tag tag-link" href="/tag/网页演示.html">网页演示</a><a class="tag tag-link" href="/tag/一键生成.html">一键生成</a></div>
+  <a class="btn" href="https://gamma.app" target="_blank" rel="noopener">前往使用 →</a>
+</div>
+<div class="tool-card filterable" data-keywords="ChatExcel 办公效率 Excel 自然语言 免公式 用说话的方式操作 Excel，不用记任何公式，告诉它要什么结果，直接给出处理好的表格。">
+  <div class="tool-card-top"><h3><a href="/tools/chatexcel.html">ChatExcel</a></h3><span class="badge badge-feat">精选</span></div>
+  <p>用说话的方式操作 Excel，不用记任何公式，告诉它要什么结果，直接给出处理好的表格。</p>
+  <div class="tool-tags"><a class="tag tag-link" href="/tag/Excel.html">Excel</a><a class="tag tag-link" href="/tag/自然语言.html">自然语言</a><a class="tag tag-link" href="/tag/免公式.html">免公式</a></div>
+  <a class="btn" href="https://chatexcel.com" target="_blank" rel="noopener">前往使用 →</a>
+</div></div>
+</section>
+
+<section>
+  <h2 class="section-title">新上架</h2>
+  <p class="section-sub">近期收录的新工具，保持新鲜度。</p>
+  <div class="tool-grid">
+<div class="tool-card filterable" data-keywords="Codex CLI 编程开发 命令行 OpenAI 本地执行 OpenAI 开源的命令行开发智能体，在本地理解整个项目，能自主完成修 bug、写功能、跑命令。">
+  <div class="tool-card-top"><h3><a href="/tools/codex-cli.html">Codex CLI</a></h3><span class="badge badge-new">新</span></div>
+  <p>OpenAI 开源的命令行开发智能体，在本地理解整个项目，能自主完成修 bug、写功能、跑命令。</p>
+  <div class="tool-tags"><a class="tag tag-link" href="/tag/命令行.html">命令行</a><a class="tag tag-link" href="/tag/OpenAI.html">OpenAI</a><a class="tag tag-link" href="/tag/本地执行.html">本地执行</a></div>
+  <a class="btn" href="https://github.com/openai/codex" target="_blank" rel="noopener">前往使用 →</a>
+</div>
+<div class="tool-card filterable" data-keywords="FLUX 图像生成 开源 写实 可本地部署 Black Forest Labs 出品的开源图像模型，写实效果出色，支持本地部署和商用，可控性强。">
+  <div class="tool-card-top"><h3><a href="/tools/flux.html">FLUX</a></h3><span class="badge badge-new">新</span></div>
+  <p>Black Forest Labs 出品的开源图像模型，写实效果出色，支持本地部署和商用，可控性强。</p>
+  <div class="tool-tags"><a class="tag tag-link" href="/tag/开源.html">开源</a><a class="tag tag-link" href="/tag/写实.html">写实</a><a class="tag tag-link" href="/tag/可本地部署.html">可本地部署</a></div>
+  <a class="btn" href="https://black-forest-labs.com" target="_blank" rel="noopener">前往使用 →</a>
+</div>
+<div class="tool-card filterable" data-keywords="Julius AI 数据分析 数据分析 对话式 可视化 上传数据后用对话的方式做分析，自动清洗、建模、出图表，不用写一行代码。">
+  <div class="tool-card-top"><h3><a href="/tools/julius-ai.html">Julius AI</a></h3><span class="badge badge-new">新</span><span class="badge badge-feat">精选</span></div>
+  <p>上传数据后用对话的方式做分析，自动清洗、建模、出图表，不用写一行代码。</p>
+  <div class="tool-tags"><a class="tag tag-link" href="/tag/数据分析.html">数据分析</a><a class="tag tag-link" href="/tag/对话式.html">对话式</a><a class="tag tag-link" href="/tag/可视化.html">可视化</a></div>
+  <a class="btn" href="https://julius.ai" target="_blank" rel="noopener">前往使用 →</a>
+</div>
+<div class="tool-card filterable" data-keywords="Notion AI 办公效率 笔记 知识库 文档 嵌在 Notion 里的 AI 助手，写作、总结、搜索、整理知识库，在笔记里直接完成。">
+  <div class="tool-card-top"><h3><a href="/tools/notion-ai.html">Notion AI</a></h3><span class="badge badge-new">新</span></div>
+  <p>嵌在 Notion 里的 AI 助手，写作、总结、搜索、整理知识库，在笔记里直接完成。</p>
+  <div class="tool-tags"><a class="tag tag-link" href="/tag/笔记.html">笔记</a><a class="tag tag-link" href="/tag/知识库.html">知识库</a><a class="tag tag-link" href="/tag/文档.html">文档</a></div>
+  <a class="btn" href="https://www.notion.so/product/ai" target="_blank" rel="noopener">前往使用 →</a>
+</div>
+<div class="tool-card filterable" data-keywords="通义千问 对话助手 阿里 全能 免费 阿里出品的全能大模型，问答、写作、代码、多模态都能干，长文本和知识问答表现稳定。">
+  <div class="tool-card-top"><h3><a href="/tools/tongyi-qianwen.html">通义千问</a></h3><span class="badge badge-new">新</span></div>
+  <p>阿里出品的全能大模型，问答、写作、代码、多模态都能干，长文本和知识问答表现稳定。</p>
+  <div class="tool-tags"><a class="tag tag-link" href="/tag/阿里.html">阿里</a><a class="tag tag-link" href="/tag/全能.html">全能</a><a class="tag tag-link" href="/tag/免费.html">免费</a></div>
+  <a class="btn" href="https://tongyi.aliyun.com" target="_blank" rel="noopener">前往使用 →</a>
+</div>
+<div class="tool-card filterable" data-keywords="天工AI 对话助手 AI搜索 带来源 免费 昆仑万维出品的 AI 搜索助手，边搜边答，直接给出带来源引用的总结答案。">
+  <div class="tool-card-top"><h3><a href="/tools/tiangong.html">天工AI</a></h3><span class="badge badge-new">新</span></div>
+  <p>昆仑万维出品的 AI 搜索助手，边搜边答，直接给出带来源引用的总结答案。</p>
+  <div class="tool-tags"><a class="tag tag-link" href="/tag/AI搜索.html">AI搜索</a><a class="tag tag-link" href="/tag/带来源.html">带来源</a><a class="tag tag-link" href="/tag/免费.html">免费</a></div>
+  <a class="btn" href="https://www.tiangong.cn" target="_blank" rel="noopener">前往使用 →</a>
+</div></div>
+</section>
+
+<section>
+  <h2 class="section-title">实战用例</h2>
+  <p class="section-sub">别人已经跑通的 AI 用法，照着做就行。</p>
+  <div class="case-grid">
+<div class="case-card filterable" data-keywords="三分钟写完一周周报 每到周五下班前要交周报，翻遍聊天记录和待办，经常想不起这周到底干了什么，憋半天憋不出来。 Kimi 豆包 DeepSeek">
+  <h3><a href="/cases/weekly-report.html">三分钟写完一周周报</a></h3>
+  <p class="scenario">每到周五下班前要交周报，翻遍聊天记录和待办，经常想不起这周到底干了什么，憋半天憋不出来。</p>
+  <span class="case-tools">用到：Kimi · 豆包 · DeepSeek</span>
+</div>
+<div class="case-card filterable" data-keywords="一句话生成整套 PPT 要做汇报或分享，从空白 PPT 开始排版、配图、调格式，一做就是大半天，做完还总不满意。 Gamma WPS AI Kimi">
+  <h3><a href="/cases/make-ppt.html">一句话生成整套 PPT</a></h3>
+  <p class="scenario">要做汇报或分享，从空白 PPT 开始排版、配图、调格式，一做就是大半天，做完还总不满意。</p>
+  <span class="case-tools">用到：Gamma · WPS AI · Kimi</span>
+</div>
+<div class="case-card filterable" data-keywords="会议录音秒变会议纪要 开会全靠手记，会后还要花时间整理纪要和待办，漏掉重点、记错任务是常态。 讯飞听见 Kimi">
+  <h3><a href="/cases/meeting-notes.html">会议录音秒变会议纪要</a></h3>
+  <p class="scenario">开会全靠手记，会后还要花时间整理纪要和待办，漏掉重点、记错任务是常态。</p>
+  <span class="case-tools">用到：讯飞听见 · Kimi</span>
+</div>
+<div class="case-card filterable" data-keywords="AI 帮你改简历、练面试 投简历石沉大海，想优化简历又不知道从哪下手；面试前想模拟演练，却找不到合适的陪练。 DeepSeek ChatGPT Kimi">
+  <h3><a href="/cases/resume-interview.html">AI 帮你改简历、练面试</a></h3>
+  <p class="scenario">投简历石沉大海，想优化简历又不知道从哪下手；面试前想模拟演练，却找不到合适的陪练。</p>
+  <span class="case-tools">用到：DeepSeek · ChatGPT · Kimi</span>
+</div>
+<div class="case-card filterable" data-keywords="AI 批量产出小红书封面和文案 想做内容但卡在出图和写文案上，一晚上憋不出几条，效率低还容易断更。 即梦AI 豆包 Midjourney">
+  <h3><a href="/cases/xiaohongshu-content.html">AI 批量产出小红书封面和文案</a></h3>
+  <p class="scenario">想做内容但卡在出图和写文案上，一晚上憋不出几条，效率低还容易断更。</p>
+  <span class="case-tools">用到：即梦AI · 豆包 · Midjourney</span>
+</div>
+<div class="case-card filterable" data-keywords="用 AI 从零做一个小工具 工作里有个重复劳动想做个工具自动化掉，但自己不是专业开发，不知道从哪开始。 Cursor Claude Code Trae">
+  <h3><a href="/cases/build-tool.html">用 AI 从零做一个小工具</a></h3>
+  <p class="scenario">工作里有个重复劳动想做个工具自动化掉，但自己不是专业开发，不知道从哪开始。</p>
+  <span class="case-tools">用到：Cursor · Claude Code · Trae</span>
+</div></div>
+</section>
+
+
+<section>
+  <h2 class="section-title">AI 与科技资讯</h2>
+  <p class="section-sub">每天自动采集的 AI 圈动态，点击查看原文。</p>
+  <div class="news-list">
+<div class="news-item">
+  <span class="news-source">The Verge</span>
+  <a href="https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games" target="_blank" rel="noopener">Researchers derailed AI cyberattacks with video games</a>
+  <span class="news-date">2026/12/12</span>
+</div>
+<div class="news-item">
+  <span class="news-source">The Verge</span>
+  <a href="https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte" target="_blank" rel="noopener">I tested a bunch of Switch 2 screen protectors, and these are the best</a>
+  <span class="news-date">2026/12/12</span>
+</div>
+<div class="news-item">
+  <span class="news-source">The Verge</span>
+  <a href="https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures" target="_blank" rel="noopener">OpenAI’s new water and power numbers are missing the big picture</a>
+  <span class="news-date">2026/12/12</span>
+</div>
+<div class="news-item">
+  <span class="news-source">The Verge</span>
+  <a href="https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds" target="_blank" rel="noopener">Ledger tells Taproot users to move funds</a>
+  <span class="news-date">2026/12/12</span>
+</div>
+<div class="news-item">
+  <span class="news-source">The Verge</span>
+  <a href="https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire" target="_blank" rel="noopener">Boys Noize on his tech obsessions and investing in yourself</a>
+  <span class="news-date">2026/12/12</span>
+</div>
+<div class="news-item">
+  <span class="news-source">The Verge</span>
+  <a href="https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart" target="_blank" rel="noopener">Why the SpaceX-Tesla merger fell apart</a>
+  <span class="news-date">2026/12/12</span>
+</div></div>
+  <p style="margin-top:14px"><a class="btn" href="/news.html">查看全部资讯 →</a></p>
+</section>
+
+<section>
+  <h2 class="section-title">赞助合作</h2>
+  <p class="section-sub">面向 AI 工具与效率产品的赞助位，按月付费，先到先得。</p>
+  <div class="sponsor-grid">
+<div class="sponsor-card">
+  <span class="sponsor-status">招租</span>
+  <h3>首页顶部横幅</h3>
+  <div class="sponsor-price">¥899/月</div>
+  <p>首页最显眼位置，全站流量入口，适合新品发布或品牌曝光</p>
+</div>
+<div class="sponsor-card">
+  <span class="sponsor-status">招租</span>
+  <h3>首页精选工具位 1</h3>
+  <div class="sponsor-price">¥499/月</div>
+  <p>精选工具卡片首位，用户浏览核心区域，点击率高</p>
+</div>
+<div class="sponsor-card">
+  <span class="sponsor-status">招租</span>
+  <h3>首页精选工具位 2</h3>
+  <div class="sponsor-price">¥399/月</div>
+  <p>精选工具卡片第二位，性价比高的稳定曝光位</p>
+</div></div>
+  <p style="margin-top:14px"><a class="btn btn-primary" href="/pay.html">立即付款 →</a> <a class="btn" href="/sponsor.html" style="margin-left:8px">查看全部赞助方案 →</a></p>
+</section>
+
+<section class="newsletter">
+  <h2>订阅更新</h2>
+  <p>每周一封，收录本周最值得用的 AI 工具和新用例。不发广告，随时退订。</p>
+  <form id="newsletter-form">
+    <input type="email" placeholder="你的邮箱" required>
+    <button type="submit">订阅</button>
+  </form>
+  <p class="form-msg" id="newsletter-msg"></p>
+</section>
+
+<p class="search-empty" id="search-empty" hidden>没有找到相关内容，试试换个关键词，或去「分类」页按场景浏览。</p>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p>AI用例库 · 什么场景，用什么工具，怎么用 —— 每天更新的 AI 工具与实战用例导航</p>
+    <p class="footer-links"><a href="/submit.html">提交工具</a> · <a href="/sponsor.html">赞助合作</a> · <a href="/llms.txt">llms.txt</a></p>
+  </div>
+</footer>
+<script src="/app.js"></script>
+</body>
+</html>

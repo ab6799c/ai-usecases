@@ -1,0 +1,631 @@
+[
+  {
+    "id": "cursor",
+    "name": "Cursor",
+    "url": "https://cursor.com",
+    "category": "编程开发",
+    "tags": [
+      "AI编程",
+      "代码编辑器",
+      "对话式开发"
+    ],
+    "summary": "AI 原生代码编辑器，把大模型直接嵌进 IDE，用对话的方式写代码、改代码、查问题，支持全仓库级重构。",
+    "bestFor": "日常写代码、快速改老项目",
+    "featured": true,
+    "isNew": false
+  },
+  {
+    "id": "claude-code",
+    "name": "Claude Code",
+    "url": "https://docs.anthropic.com/en/docs/claude-code",
+    "category": "编程开发",
+    "tags": [
+      "命令行",
+      "自主执行",
+      "开发智能体"
+    ],
+    "summary": "跑在终端里的开发智能体，你说一句需求，它自己读代码、改文件、跑测试，直到把活儿干完。",
+    "bestFor": "想体验 Agent 式开发、自动化改代码",
+    "featured": true,
+    "isNew": false
+  },
+  {
+    "id": "github-copilot",
+    "name": "GitHub Copilot",
+    "url": "https://github.com/features/copilot",
+    "category": "编程开发",
+    "tags": [
+      "代码补全",
+      "IDE插件",
+      "官方"
+    ],
+    "summary": "GitHub 出品的代码补全助手，接进 VS Code 等主流编辑器，边写边补，支持多语言和整段代码生成。",
+    "bestFor": "写常规代码时提速",
+    "featured": false,
+    "isNew": false
+  },
+  {
+    "id": "codex-cli",
+    "name": "Codex CLI",
+    "url": "https://github.com/openai/codex",
+    "category": "编程开发",
+    "tags": [
+      "命令行",
+      "OpenAI",
+      "本地执行"
+    ],
+    "summary": "OpenAI 开源的命令行开发智能体，在本地理解整个项目，能自主完成修 bug、写功能、跑命令。",
+    "bestFor": "习惯命令行、想在本地跑自动化开发",
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "trae",
+    "name": "Trae",
+    "url": "https://trae.com.cn",
+    "category": "编程开发",
+    "tags": [
+      "AI IDE",
+      "中文友好",
+      "免费"
+    ],
+    "summary": "字节跳动出品的 AI IDE，中文对话体验好，自带 Builder 模式，描述需求就能生成完整项目。",
+    "bestFor": "中文用户、快速搭项目原型",
+    "featured": false,
+    "isNew": false
+  },
+  {
+    "id": "deepseek",
+    "name": "DeepSeek",
+    "url": "https://chat.deepseek.com",
+    "category": "对话助手",
+    "tags": [
+      "国产",
+      "推理强",
+      "免费"
+    ],
+    "summary": "国产大模型里的推理强者，逻辑分析、数学、代码能力突出，对话响应快，日常使用基本免费。",
+    "bestFor": "需要深度推理、复杂问题拆解",
+    "featured": true,
+    "isNew": false
+  },
+  {
+    "id": "kimi",
+    "name": "Kimi",
+    "url": "https://kimi.moonshot.cn",
+    "category": "对话助手",
+    "tags": [
+      "长文本",
+      "文件阅读",
+      "免费"
+    ],
+    "summary": "擅长读长文档、长网页，丢一个 PDF 或链接就能总结、提炼、问答，处理资料非常省时间。",
+    "bestFor": "读长文档、整理资料",
+    "featured": true,
+    "isNew": false
+  },
+  {
+    "id": "doubao",
+    "name": "豆包",
+    "url": "https://www.doubao.com",
+    "category": "对话助手",
+    "tags": [
+      "字节",
+      "全能",
+      "免费"
+    ],
+    "summary": "字节出品的全能助手，对话、写作、翻译、搜信息都能干，还有图片理解和语音对话能力。",
+    "bestFor": "日常写作、生活工作杂活",
+    "featured": false,
+    "isNew": false
+  },
+  {
+    "id": "gamma",
+    "name": "Gamma",
+    "url": "https://gamma.app",
+    "category": "办公效率",
+    "tags": [
+      "PPT",
+      "网页演示",
+      "一键生成"
+    ],
+    "summary": "输入一句话或一个主题，自动生成整套 PPT 或网页演示文稿，设计感在线，改起来也方便。",
+    "bestFor": "快速做 PPT、演示稿",
+    "featured": true,
+    "isNew": false
+  },
+  {
+    "id": "chatexcel",
+    "name": "ChatExcel",
+    "url": "https://chatexcel.com",
+    "category": "办公效率",
+    "tags": [
+      "Excel",
+      "自然语言",
+      "免公式"
+    ],
+    "summary": "用说话的方式操作 Excel，不用记任何公式，告诉它要什么结果，直接给出处理好的表格。",
+    "bestFor": "不熟 Excel 公式、批量处理表格",
+    "featured": true,
+    "isNew": false
+  },
+  {
+    "id": "wps-ai",
+    "name": "WPS AI",
+    "url": "https://ai.wps.cn",
+    "category": "办公效率",
+    "tags": [
+      "WPS",
+      "文档",
+      "表格"
+    ],
+    "summary": "嵌在 WPS 里的 AI，写文档、做表格、生成演示都能在熟悉的界面里完成，文件不用来回倒。",
+    "bestFor": "日常办公、不想换软件",
+    "featured": false,
+    "isNew": false
+  },
+  {
+    "id": "midjourney",
+    "name": "Midjourney",
+    "url": "https://www.midjourney.com",
+    "category": "图像生成",
+    "tags": [
+      "文生图",
+      "艺术感",
+      "画质高"
+    ],
+    "summary": "出图质感公认的天花板之一，艺术感和细节表现强，适合高质量视觉创作和概念设计。",
+    "bestFor": "高质量出图、艺术创作",
+    "featured": true,
+    "isNew": false
+  },
+  {
+    "id": "jimeng",
+    "name": "即梦AI",
+    "url": "https://jimeng.jianying.com",
+    "category": "图像生成",
+    "tags": [
+      "国产",
+      "中文提示词",
+      "免费额度"
+    ],
+    "summary": "字节出品的图像生成工具，中文提示词理解好，出图快，每天有免费额度，适合日常出图。",
+    "bestFor": "中文出图、日常创作",
+    "featured": false,
+    "isNew": false
+  },
+  {
+    "id": "flux",
+    "name": "FLUX",
+    "url": "https://black-forest-labs.com",
+    "category": "图像生成",
+    "tags": [
+      "开源",
+      "写实",
+      "可本地部署"
+    ],
+    "summary": "Black Forest Labs 出品的开源图像模型，写实效果出色，支持本地部署和商用，可控性强。",
+    "bestFor": "想本地部署、需要商用出图",
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "sora",
+    "name": "Sora",
+    "url": "https://openai.com/sora",
+    "category": "视频生成",
+    "tags": [
+      "文生视频",
+      "高画质",
+      "长镜头"
+    ],
+    "summary": "OpenAI 的视频生成模型，文字描述直接变成高质量视频，镜头语言和时长表现都领先。",
+    "bestFor": "高质量视频创意、概念片",
+    "featured": true,
+    "isNew": false
+  },
+  {
+    "id": "kling",
+    "name": "可灵AI",
+    "url": "https://klingai.com",
+    "category": "视频生成",
+    "tags": [
+      "国产",
+      "图生视频",
+      "免费额度"
+    ],
+    "summary": "快手出品的视频生成工具，图生视频效果自然，人物动作和场景连贯性好，国内可直接使用。",
+    "bestFor": "国产视频生成、图生视频",
+    "featured": true,
+    "isNew": false
+  },
+  {
+    "id": "runway",
+    "name": "Runway",
+    "url": "https://runwayml.com",
+    "category": "视频生成",
+    "tags": [
+      "视频编辑",
+      "AI工具箱",
+      "专业"
+    ],
+    "summary": "老牌 AI 视频平台，除了生成视频，还有一堆视频编辑工具，适合做专业级创作。",
+    "bestFor": "专业视频创作、后期处理",
+    "featured": false,
+    "isNew": false
+  },
+  {
+    "id": "manus",
+    "name": "Manus",
+    "url": "https://manus.im",
+    "category": "智能体",
+    "tags": [
+      "通用Agent",
+      "自主执行",
+      "交付成果"
+    ],
+    "summary": "通用智能体，给个任务它自己规划、调用工具、执行到底，最后直接交付完整结果，不用你一步步教。",
+    "bestFor": "不想手把手教 AI 的复杂任务",
+    "featured": true,
+    "isNew": false
+  },
+  {
+    "id": "coze",
+    "name": "扣子 Coze",
+    "url": "https://www.coze.cn",
+    "category": "智能体",
+    "tags": [
+      "国产",
+      "低代码",
+      "插件生态"
+    ],
+    "summary": "字节出品的智能体搭建平台，拖拽式配置，接插件、接知识库，零代码就能做出能干活的 Bot。",
+    "bestFor": "自己搭智能体、做自动化流程",
+    "featured": true,
+    "isNew": false
+  },
+  {
+    "id": "dify",
+    "name": "Dify",
+    "url": "https://dify.ai",
+    "category": "智能体",
+    "tags": [
+      "开源",
+      "工作流",
+      "可自部署"
+    ],
+    "summary": "开源的 AI 应用开发平台，用工作流方式搭建 Agent，可以接入自己的模型和知识库，可私有化部署。",
+    "bestFor": "想自部署、搭复杂工作流",
+    "featured": false,
+    "isNew": false
+  },
+  {
+    "id": "suno",
+    "name": "Suno",
+    "url": "https://suno.com",
+    "category": "音频语音",
+    "tags": [
+      "AI音乐",
+      "写歌",
+      "一键成歌"
+    ],
+    "summary": "输入一个主题或几句歌词，直接生成带人声的完整歌曲，词曲编唱一次到位。",
+    "bestFor": "快速写歌、音乐创作",
+    "featured": true,
+    "isNew": false
+  },
+  {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "url": "https://elevenlabs.io",
+    "category": "音频语音",
+    "tags": [
+      "AI配音",
+      "语音克隆",
+      "多语言"
+    ],
+    "summary": "语音合成领域的标杆，音色自然、支持语音克隆和多语言，做有声内容和配音非常顺手。",
+    "bestFor": "AI 配音、有声内容制作",
+    "featured": false,
+    "isNew": false
+  },
+  {
+    "id": "xf-tingxie",
+    "name": "讯飞听见",
+    "url": "https://iflyrec.com",
+    "category": "音频语音",
+    "tags": [
+      "语音转写",
+      "会议纪要",
+      "国产"
+    ],
+    "summary": "语音转文字的老牌工具，会议录音、采访素材一键转写，还能自动生成会议纪要。",
+    "bestFor": "会议记录、采访转写",
+    "featured": false,
+    "isNew": false
+  },
+  {
+    "id": "julius-ai",
+    "name": "Julius AI",
+    "url": "https://julius.ai",
+    "category": "数据分析",
+    "tags": [
+      "数据分析",
+      "对话式",
+      "可视化"
+    ],
+    "summary": "上传数据后用对话的方式做分析，自动清洗、建模、出图表，不用写一行代码。",
+    "bestFor": "不懂代码、要做数据分析",
+    "featured": true,
+    "isNew": true
+  },
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "url": "https://chat.openai.com",
+    "category": "对话助手",
+    "tags": [
+      "全能",
+      "生态强",
+      "多模态"
+    ],
+    "summary": "AI 对话的标杆产品，综合能力强，插件和生态丰富，能处理写作、编程、分析、图片等各类任务。",
+    "bestFor": "综合能力需求、各种杂活",
+    "featured": false,
+    "isNew": false
+  },
+  {
+    "id": "notion-ai",
+    "name": "Notion AI",
+    "url": "https://www.notion.so/product/ai",
+    "category": "办公效率",
+    "tags": [
+      "笔记",
+      "知识库",
+      "文档"
+    ],
+    "summary": "嵌在 Notion 里的 AI 助手，写作、总结、搜索、整理知识库，在笔记里直接完成。",
+    "bestFor": "知识管理和文档写作",
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "tongyi-qianwen",
+    "name": "通义千问",
+    "url": "https://tongyi.aliyun.com",
+    "category": "对话助手",
+    "tags": [
+      "阿里",
+      "全能",
+      "免费"
+    ],
+    "summary": "阿里出品的全能大模型，问答、写作、代码、多模态都能干，长文本和知识问答表现稳定。",
+    "bestFor": "综合问答、办公写作",
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "wenxin-yiyan",
+    "name": "文心一言",
+    "url": "https://yiyan.baidu.com",
+    "category": "对话助手",
+    "tags": [
+      "百度",
+      "中文",
+      "免费"
+    ],
+    "summary": "百度出品的中文大模型，中文理解和知识问答见长，整合了百度搜索能力。",
+    "bestFor": "中文问答、搜索增强",
+    "featured": false,
+    "isNew": false
+  },
+  {
+    "id": "yuanbao",
+    "name": "腾讯元宝",
+    "url": "https://yuanbao.tencent.com",
+    "category": "对话助手",
+    "tags": [
+      "腾讯",
+      "微信生态",
+      "免费"
+    ],
+    "summary": "腾讯出品的 AI 助手，深度接入微信生态，能读公众号长文、总结内容、搜微信生态信息。",
+    "bestFor": "看公众号长文、微信生态使用",
+    "featured": false,
+    "isNew": false
+  },
+  {
+    "id": "xinghuo",
+    "name": "讯飞星火",
+    "url": "https://xinghuo.xfyun.cn",
+    "category": "对话助手",
+    "tags": [
+      "国产",
+      "语音强",
+      "免费"
+    ],
+    "summary": "科大讯飞的大模型，语音识别和语音交互能力突出，办公和教育场景很实用。",
+    "bestFor": "语音交互、办公教育",
+    "featured": false,
+    "isNew": false
+  },
+  {
+    "id": "tiangong",
+    "name": "天工AI",
+    "url": "https://www.tiangong.cn",
+    "category": "对话助手",
+    "tags": [
+      "AI搜索",
+      "带来源",
+      "免费"
+    ],
+    "summary": "昆仑万维出品的 AI 搜索助手，边搜边答，直接给出带来源引用的总结答案。",
+    "bestFor": "查资料、需要来源的问答",
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "tongyi-lingma",
+    "name": "通义灵码",
+    "url": "https://tongyilingma.aliyun.com",
+    "category": "编程开发",
+    "tags": [
+      "代码补全",
+      "IDE插件",
+      "阿里"
+    ],
+    "summary": "阿里出品的智能编码助手，装进 IDE 后提供代码补全、注释生成、单测生成等能力。",
+    "bestFor": "日常编码提速、团队协作",
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "windsurf",
+    "name": "Windsurf",
+    "url": "https://windsurf.com",
+    "category": "编程开发",
+    "tags": [
+      "AI IDE",
+      "代理式开发"
+    ],
+    "summary": "主打代理式开发的 AI 编辑器，能自主拆任务、改代码、跑验证，开发流程连贯。",
+    "bestFor": "想体验全程自动的开发流程",
+    "featured": false,
+    "isNew": false
+  },
+  {
+    "id": "cline",
+    "name": "Cline",
+    "url": "https://cline.bot",
+    "category": "编程开发",
+    "tags": [
+      "开源",
+      "VS Code插件",
+      "自主执行"
+    ],
+    "summary": "开源的 VS Code 编程智能体，在编辑器里自主规划、读写代码、执行命令完成任务。",
+    "bestFor": "免费开源的自主编程体验",
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "kolors",
+    "name": "可图Kolors",
+    "url": "https://kolors.kuaishou.com",
+    "category": "图像生成",
+    "tags": [
+      "国产",
+      "开源",
+      "免费"
+    ],
+    "summary": "快手开源的图像生成模型，中文场景出图质量高，支持本地部署，可免费使用。",
+    "bestFor": "中文出图、本地部署",
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "stable-diffusion",
+    "name": "Stable Diffusion",
+    "url": "https://stability.ai",
+    "category": "图像生成",
+    "tags": [
+      "开源",
+      "生态强",
+      "可本地部署"
+    ],
+    "summary": "开源图像模型的鼻祖，插件和生态最丰富，可完全本地部署，出图风格自由可控。",
+    "bestFor": "深度定制、本地部署出图",
+    "featured": false,
+    "isNew": false
+  },
+  {
+    "id": "jianying",
+    "name": "剪映",
+    "url": "https://www.capcut.cn",
+    "category": "视频生成",
+    "tags": [
+      "剪辑",
+      "AI功能",
+      "国产"
+    ],
+    "summary": "字节出品的剪辑工具，自带 AI 字幕、图文成片、智能剪辑，做视频门槛极低。",
+    "bestFor": "快速剪视频、图文转视频",
+    "featured": false,
+    "isNew": false
+  },
+  {
+    "id": "vidu",
+    "name": "Vidu",
+    "url": "https://www.vidu.studio",
+    "category": "视频生成",
+    "tags": [
+      "文生视频",
+      "国产",
+      "免费额度"
+    ],
+    "summary": "生数科技出品的视频生成工具，图生视频和文生视频都支持，人物一致性表现好。",
+    "bestFor": "国产视频生成、人物一致",
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "pika",
+    "name": "Pika",
+    "url": "https://pika.art",
+    "category": "视频生成",
+    "tags": [
+      "文生视频",
+      "创意",
+      "免费额度"
+    ],
+    "summary": "主打创意和风格化的视频生成工具，把文字或图片变成有想象力的短片。",
+    "bestFor": "创意短片、风格化视频",
+    "featured": false,
+    "isNew": false
+  },
+  {
+    "id": "yuanqi",
+    "name": "腾讯元器",
+    "url": "https://yuanqi.tencent.com",
+    "category": "智能体",
+    "tags": [
+      "国产",
+      "低代码",
+      "微信分发"
+    ],
+    "summary": "腾讯的智能体搭建平台，低代码创建 Bot，可一键分发到微信，适合做内容和服务。",
+    "bestFor": "微信生态里搭智能体",
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "fastgpt",
+    "name": "FastGPT",
+    "url": "https://fastgpt.in",
+    "category": "智能体",
+    "tags": [
+      "开源",
+      "知识库",
+      "可自部署"
+    ],
+    "summary": "开源的知识库问答平台，导入资料就能搭建专属问答机器人，可私有化部署。",
+    "bestFor": "搭建自己的知识库问答",
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "秘塔写作猫",
+    "name": "秘塔写作猫",
+    "url": "https://xiezuocat.com",
+    "category": "对话助手",
+    "tags": [
+      "AI写作",
+      "文本校对",
+      "改写润色"
+    ],
+    "summary": "秘塔科技出品的 AI 写作平台，集文本校对、改写润色、AI 写作、自动配图于一体，覆盖写作全流程，大幅提升写作效率。",
+    "bestFor": "写作润色、文本校对、文章生成",
+    "featured": false,
+    "isNew": true
+  }
+]

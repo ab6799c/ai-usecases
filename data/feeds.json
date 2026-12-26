@@ -1,0 +1,22 @@
+[
+  {
+    "name": "OpenAI 官方",
+    "url": "https://openai.com/news/rss.xml",
+    "enabled": true
+  },
+  {
+    "name": "arXiv 人工智能",
+    "url": "https://export.arxiv.org/rss/cs.AI",
+    "enabled": true
+  },
+  {
+    "name": "Hacker News · AI",
+    "url": "https://hnrss.org/newest?q=AI",
+    "enabled": true
+  },
+  {
+    "name": "The Verge",
+    "url": "https://www.theverge.com/rss/index.xml",
+    "enabled": true
+  }
+]
