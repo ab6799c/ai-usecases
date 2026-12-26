@@ -311,6 +311,16 @@ table.price-table th { background: #f0f1fb; }
 }
 .pay-refund { margin-top: 12px; font-size: 13px; color: var(--muted); }
 
+/* 1 元支持区 */
+.tip-card {
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 20px 22px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center;
+  justify-content: space-between;
+}
+.tip-card .tip-text h3 { font-size: 16px; margin: 0 0 4px; }
+.tip-card .tip-text p { font-size: 13.5px; color: var(--muted); margin: 0; }
+.tip-amount { font-size: 22px; font-weight: 800; color: var(--accent); }
+
 /* 页脚 */
 .site-footer {
   border-top: 1px solid var(--border); background: #fff; padding: 26px 0;
@@ -564,6 +574,24 @@ def build_index(tools, cats, cases, sponsors, news):
                  price=esc(s["price"]), desc=esc(s["desc"]))
                 for s in sponsors["slots"][:3])
 
+    tip_section = ""
+    tip = sponsors.get("tip") or {}
+    if tip.get("enabled"):
+        tip_section = """
+<section>
+  <h2 class="section-title">支持一下</h2>
+  <div class="tip-card">
+    <div class="tip-text">
+      <h3>{title} · <span class="tip-amount">{amount}</span></h3>
+      <p>{desc}</p>
+    </div>
+    <a class="btn btn-primary" href="/pay.html">{cta} →</a>
+  </div>
+</section>""".format(title=esc(tip.get("title", "请我喝杯咖啡")),
+                      amount=esc(tip.get("amount", "¥1 起")),
+                      desc=esc(tip.get("desc", "")),
+                      cta=esc(tip.get("cta", "去支持")))
+
     news_section = ""
     if news_preview:
         news_section = """
@@ -629,6 +657,8 @@ def build_index(tools, cats, cases, sponsors, news):
   <p style="margin-top:14px"><a class="btn btn-primary" href="/pay.html">立即付款 →</a> <a class="btn" href="/sponsor.html" style="margin-left:8px">查看全部赞助方案 →</a></p>
 </section>
 
+{tip_section}
+
 <section class="newsletter">
   <h2>订阅更新</h2>
   <p>每周一封，收录本周最值得用的 AI 工具和新用例。不发广告，随时退订。</p>
@@ -648,6 +678,7 @@ def build_index(tools, cats, cases, sponsors, news):
         case_preview="".join(case_card(c) for c in case_preview),
         news_section=news_section,
         sponsor_cards=sponsor_cards,
+        tip_section=tip_section,
     )
     return page_shell(SITE_NAME, SITE_SLOGAN, content)
 
@@ -943,11 +974,29 @@ def build_pay_page(sponsors):
         for m in pay.get("methods", []))
     steps = "".join("<li>{}</li>".format(esc(s)) for s in pay.get("steps", []))
     email = sponsors["contact"].split("：")[-1].split("（")[0]
+    tip = sponsors.get("tip") or {}
+    tip_block = ""
+    if tip.get("enabled"):
+        tip_block = """
+<section>
+  <h2 class="section-title">支持一下 · {amount}</h2>
+  <div class="tip-card">
+    <div class="tip-text">
+      <h3>{title}</h3>
+      <p>{desc}</p>
+    </div>
+    <div class="pay-contact" style="margin-top:0">{contact}</div>
+  </div>
+</section>""".format(title=esc(tip.get("title", "请我喝杯咖啡")),
+                      amount=esc(tip.get("amount", "¥1 起")),
+                      desc=esc(tip.get("desc", "")),
+                      contact=esc(tip.get("contact", "")))
     content = """
 <div class="page-head">
   <h1>付款与收款方式</h1>
   <p>选好赞助位后，按下面任意一种方式付款；到账后 10 分钟内上线。</p>
 </div>
+{tip_block}
 <section>
   <h2 class="section-title">收款方式</h2>
   <div class="sponsor-grid">{methods}</div>
@@ -964,7 +1013,7 @@ def build_pay_page(sponsors):
     <p style="margin-top:10px"><a class="btn btn-primary" href="mailto:{email}">发邮件咨询 →</a></p>
   </div>
 </section>
-""".format(methods=method_cards, steps=steps,
+""".format(tip_block=tip_block, methods=method_cards, steps=steps,
            refund=esc(pay.get("refund", "")),
            contact=esc(sponsors["contact"]), email=esc(email))
     return page_shell("付款方式", "AI用例库赞助位收款方式与付款流程。", content)

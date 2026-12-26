@@ -227,6 +227,16 @@ table.price-table th { background: #f0f1fb; }
 }
 .pay-refund { margin-top: 12px; font-size: 13px; color: var(--muted); }
 
+/* 1 元支持区 */
+.tip-card {
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 20px 22px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center;
+  justify-content: space-between;
+}
+.tip-card .tip-text h3 { font-size: 16px; margin: 0 0 4px; }
+.tip-card .tip-text p { font-size: 13.5px; color: var(--muted); margin: 0; }
+.tip-amount { font-size: 22px; font-weight: 800; color: var(--accent); }
+
 /* 页脚 */
 .site-footer {
   border-top: 1px solid var(--border); background: #fff; padding: 26px 0;
