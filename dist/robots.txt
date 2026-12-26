@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aihub-usecases.vercel.app/sitemap.xml
+Sitemap: https://ab6799c.github.io/ai-usecases/sitemap.xml

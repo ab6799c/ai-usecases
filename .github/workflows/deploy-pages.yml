@@ -26,6 +26,7 @@ jobs:
         run: python scripts/build_site.py
         env:
           AIHUB_SITE_URL: ${{ vars.SITE_URL }}
+          AIHUB_BASE_PATH: ${{ vars.BASE_PATH }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

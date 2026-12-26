@@ -36,6 +36,11 @@ DATA_DIR = os.path.join(BASE_DIR, "data")
 DIST_DIR = os.path.join(BASE_DIR, "dist")
 
 SITE_URL = os.environ.get("AIHUB_SITE_URL", "https://aihub.example.com").rstrip("/")
+
+# 站点部署在子路径时（如 GitHub Pages 的 /ai-usecases/），静态资源与站内链接用相对路径。
+BASE_PATH = os.environ.get("AIHUB_BASE_PATH", "/").strip("/")
+if BASE_PATH:
+    BASE_PATH = "/" + BASE_PATH
 SITE_NAME = "AI用例库"
 SITE_SLOGAN = "什么场景，用什么工具，怎么用 —— 每天更新的 AI 工具与实战用例导航"
 
@@ -1041,6 +1046,12 @@ def main():
     for path, content in pages.items():
         full = os.path.join(DIST_DIR, path)
         os.makedirs(os.path.dirname(full), exist_ok=True)
+        depth = path.count("/")
+        prefix = "../" * depth
+        base = BASE_PATH + "/" + prefix
+        if base != "/":
+            # 站内绝对路径统一改成「站点前缀 + 相对路径」：子路径部署（GitHub Pages）和子目录页面都不会 404
+            content = re.sub(r'(href|src)="/(?!/)', lambda m: m.group(1) + '="' + base, content)
         with open(full, "w", encoding="utf-8") as f:
             f.write(content)
 
